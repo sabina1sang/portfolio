@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabina Sangraula | Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/yourkit.js" crossorigin="anonymous"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- AOS Animation -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">Sabina<span class="highlight"></span></div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+        <button class="toggle-theme" id="theme-toggle">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text" data-aos="fade-up">
+      <h1>Sabina Sangraula</h1>
+      <p class="title"><span id="typing"></span></p>
+      <p class="subtitle">I build intelligent solutions that make people’s lives easier.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about-section">
+    <div class="about-container" data-aos="fade-up">
+      <div class="profile-photo">
+        <img src="assets/profile.jpg" alt="Sabina Sangraula">
+      </div>
+      <div class="about-info">
+        <h2>Who am I?</h2>
+        <p>
+          I'm a Python enthusiast diving deep into AI/ML and software development. I love building projects that combine 
+          data, algorithms, and design to solve real-world problems.
+        </p>
+        <div class="personal-details">
+          <p><strong>Name:</strong> Sabina Sangraula</p>
+          <p><strong>Email:</strong> <a href="mailto:sabinasangraula1@gmail.com">sabinasangraula1@gmail.com</a></p>
+          <p><strong>From:</strong> Lalitpur, Nepal</p>
+          <p><strong>College:</strong> The British College, Kathmandu</p>
+        </div>
+        <div class="about-buttons">
+          <a href="assets/Sabina_Sangraula_Resume.pdf" class="btn" download>📄 Download CV</a>
+          <a href="#contact" class="btn btn-outline">🤖 Ask with AI</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills-section">
+    <h2>My Skills</h2>
+    <div class="skills-grid" data-aos="fade-up">
+
+      <div class="skill-card"><h3>Languages</h3><div class="progress"><span style="width:90%">Python</span></div><div class="progress"><span style="width:75%">Java</span></div></div>
+      <div class="skill-card"><h3>ML & Tools</h3><p>TensorFlow, Keras, Scikit-learn, Pandas, NumPy</p></div>
+      <div class="skill-card"><h3>Full-Stack</h3><p>Django, REST APIs, Tailwind CSS, Leaflet.js</p></div>
+      <div class="skill-card"><h3>Visualization</h3><p>Matplotlib, Seaborn, OpenCV</p></div>
+      <div class="skill-card"><h3>Evaluation</h3><p>Confusion Matrix, ROC AUC, Precision-Recall</p></div>
+      <div class="skill-card"><h3>Platforms</h3><p>Git, Jupyter, VS Code</p></div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects-section">
+    <h2>Featured Projects</h2>
+    <div class="projects-container">
+
+      <div class="project-card" data-aos="fade-up">
+        <img src="assets/medfinder.png" alt="MedFinder App">
+        <h3>MedFinder — Medicine Search & Pharmacy Locator</h3>
+        <p class="project-description">Django app for searching medicines & locating pharmacies with real-time mapping.</p>
+        <a href="https://github.com/sabina1sang/MedicineFinder" target="_blank" class="btn btn-project">View Project</a>
+      </div>
+
+      <div class="project-card" data-aos="fade-up">
+        <img src="assets/mnist.png" alt="MNIST Classifier">
+        <h3>MNIST Digit Classification</h3>
+        <p class="project-description">Custom neural network from scratch with NumPy for digit recognition.</p>
+        <a href="https://github.com/sabina1sang/AI_ML_Projects" target="_blank" class="btn btn-project">View Project</a>
+      </div>
+
+      <!-- Add more project cards like above -->
+
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" class="timeline-section">
+    <h2>My Journey</h2>
+    <div class="timeline" data-aos="fade-up">
+      <div class="timeline-item">
+        <span class="date">2023 - Present</span>
+        <h3>BSc (Hons) Computing</h3>
+        <p>The British College, Kathmandu</p>
+      </div>
+      <div class="timeline-item">
+        <span class="date">2022</span>
+        <h3>AI/ML Projects</h3>
+        <p>Started hands-on learning and building ML models.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+    <p>Let’s connect! You can reach me via email, LinkedIn, GitHub, or this form.</p>
+    <div class="contact-container" data-aos="fade-up">
+      <form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="_replyto" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p>📧 <a href="mailto:sabinasangraula1@gmail.com">sabinasangraula1@gmail.com</a></p>
+        <p>📍 Lalitpur, Nepal</p>
+        <p>🔗 <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a></p>
+        <p>💻 <a href="https://github.com/yourusername" target="_blank">GitHub</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Sabina Sangraula. Built with ❤️ and Python.</p>
+  </footer>
+
+  <!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
