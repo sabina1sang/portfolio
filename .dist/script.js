@@ -11,7 +11,7 @@ if (themeToggle) {
 }
 
 // Typing Effect
-const roles = ["AI/ML Engineer", "Python Developer", "Problem Solver"];
+const roles = ["Web Developer", "Full-Stack Developer", "UI/UX Enthusiast"];
 let i = 0, j = 0, isDeleting = false;
 
 function type() {
@@ -41,3 +41,12 @@ function type() {
 
 // Start typing after page loads
 document.addEventListener("DOMContentLoaded", type);
+document.addEventListener("DOMContentLoaded", () => {
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    hamburger.classList.toggle('toggle');
+  });
+});
